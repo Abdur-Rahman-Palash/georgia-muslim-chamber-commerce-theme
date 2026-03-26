@@ -1,0 +1,223 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.3/theme.json",
+	"version": 2,
+	"title": "Georgia Muslim Chamber of Commerce",
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"color": "#1a5f3f",
+					"name": "Primary Green",
+					"slug": "primary-green"
+				},
+				{
+					"color": "#2d8659",
+					"name": "Light Green",
+					"slug": "light-green"
+				},
+				{
+					"color": "#d4a574",
+					"name": "Accent Gold",
+					"slug": "accent-gold"
+				},
+				{
+					"color": "#222222",
+					"name": "Dark Text",
+					"slug": "dark-text"
+				},
+				{
+					"color": "#f8f9fa",
+					"name": "Light Gray",
+					"slug": "light-gray"
+				},
+				{
+					"color": "#ffffff",
+					"name": "White",
+					"slug": "white"
+				},
+				{
+					"color": "#e9ecef",
+					"name": "Border Gray",
+					"slug": "border-gray"
+				}
+			]
+		},
+		"typography": {
+			"fontFamilies": [
+				{
+					"fontFamily": "system-ui, -apple-system, sans-serif",
+					"name": "System Font",
+					"slug": "system-font"
+				},
+				{
+					"fontFamily": "Georgia, serif",
+					"name": "Georgia",
+					"slug": "georgia"
+				}
+			],
+			"fontSizes": [
+				{
+					"size": "0.875rem",
+					"name": "Small",
+					"slug": "small"
+				},
+				{
+					"size": "1rem",
+					"name": "Body",
+					"slug": "body"
+				},
+				{
+					"size": "1.125rem",
+					"name": "Medium",
+					"slug": "medium"
+				},
+				{
+					"size": "1.25rem",
+					"name": "Large",
+					"slug": "large"
+				},
+				{
+					"size": "1.5rem",
+					"name": "Extra Large",
+					"slug": "extra-large"
+				},
+				{
+					"size": "2rem",
+					"name": "2XL",
+					"slug": "2xl"
+				},
+				{
+					"size": "2.5rem",
+					"name": "3XL",
+					"slug": "3xl"
+				},
+				{
+					"size": "3rem",
+					"name": "4XL",
+					"slug": "4xl"
+				}
+			]
+		},
+		"spacing": {
+			"spacingSizes": [
+				{
+					"size": "0.5rem",
+					"name": "Small",
+					"slug": "small"
+				},
+				{
+					"size": "1rem",
+					"name": "Medium",
+					"slug": "medium"
+				},
+				{
+					"size": "1.5rem",
+					"name": "Large",
+					"slug": "large"
+				},
+				{
+					"size": "2rem",
+					"name": "Extra Large",
+					"slug": "extra-large"
+				},
+				{
+					"size": "3rem",
+					"name": "2XL",
+					"slug": "2xl"
+				},
+				{
+					"size": "4rem",
+					"name": "3XL",
+					"slug": "3xl"
+				}
+			],
+			"spacingScale": {
+				"operator": "*",
+				"increment": 1.5,
+				"steps": 7,
+				"mediumStep": 3
+			}
+		},
+		"custom": {
+			"brandColorPrimary": "#1a5f3f",
+			"brandColorSecondary": "#2d8659",
+			"brandColorAccent": "#d4a574",
+			"brandColorDark": "#222222",
+			"brandColorLight": "#f8f9fa",
+			"socialIconFacebook": "#1877F2",
+			"socialIconTwitter": "#000000",
+			"socialIconLinkedin": "#0A66C2",
+			"socialIconInstagram": "#E4405F"
+		}
+	},
+	"styles": {
+		"color": {
+			"background": "#ffffff",
+			"text": "#222222"
+		},
+		"typography": {
+			"fontFamily": "system-ui, -apple-system, sans-serif",
+			"fontSize": "1rem",
+			"lineHeight": 1.6
+		},
+		"elements": {
+			"link": {
+				"color": {
+					"text": "#1a5f3f"
+				},
+				":hover": {
+					"color": {
+						"text": "#2d8659"
+					}
+				}
+			},
+			"button": {
+				"color": {
+					"background": "#1a5f3f",
+					"text": "#ffffff"
+				},
+				"border": {
+					"radius": "0.375rem"
+				},
+				"padding": {
+					"top": "0.5rem",
+					"right": "1rem",
+					"bottom": "0.5rem",
+					"left": "1rem"
+				},
+				":hover": {
+					"color": {
+						"background": "#2d8659"
+					}
+				}
+			},
+			"heading": {
+				"typography": {
+					"fontWeight": "700",
+					"lineHeight": 1.2
+				},
+				"color": {
+					"text": "#222222"
+				}
+			}
+		},
+		"blocks": {
+			"core/heading": {
+				"typography": {
+					"fontWeight": "700"
+				}
+			},
+			"core/paragraph": {
+				"typography": {
+					"lineHeight": 1.8
+				}
+			},
+			"core/button": {
+				"color": {
+					"background": "#1a5f3f",
+					"text": "#ffffff"
+				}
+			}
+		}
+	}
+}
