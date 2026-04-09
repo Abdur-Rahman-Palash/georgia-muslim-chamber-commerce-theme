@@ -2,7 +2,7 @@
 /**
  * Header Template
  *
- * @package GMCC_Theme
+ * @package DEMO_Theme
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -15,6 +15,10 @@ if ( ! defined( 'ABSPATH' ) ) {
 	<meta charset="<?php bloginfo( 'charset' ); ?>">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<link rel="profile" href="https://gmpg.org/xfn/11">
+	<!-- Barlow Font -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 	<?php wp_head(); ?>
 </head>
 
@@ -22,11 +26,11 @@ if ( ! defined( 'ABSPATH' ) ) {
 	<?php wp_body_open(); ?>
 
 	<!-- Skip to content link for accessibility -->
-	<a href="#main-content" class="skip-to-content"><?php _e( 'Skip to content', 'gmcc-theme' ); ?></a>
+	<a href="#main-content" class="skip-to-content"><?php _e( 'Skip to content', 'demo-theme' ); ?></a>
 
 	<header id="site-header" class="site-header" role="banner">
 		<!-- Premium Sticky Navigation -->
-		<nav id="site-navigation" class="nav-premium" aria-label="<?php _e( 'Main Navigation', 'gmcc-theme' ); ?>">
+		<nav id="site-navigation" class="nav-premium" aria-label="<?php _e( 'Main Navigation', 'demo-theme' ); ?>">
 			<div class="nav-container">
 				<!-- Logo Section -->
 				<div class="nav-logo">
@@ -36,7 +40,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 					} else {
 						?>
 						<a href="<?php echo esc_url( home_url( '/' ) ); ?>" class="logo-text">
-							GMCC
+							DEMO
 						</a>
 						<?php
 					}
@@ -44,7 +48,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 				</div>
 
 				<!-- Mobile Menu Toggle -->
-				<button class="nav-toggle" id="nav-toggle" aria-label="<?php _e( 'Toggle navigation', 'gmcc-theme' ); ?>" aria-expanded="false">
+				<button class="nav-toggle" id="nav-toggle" aria-label="<?php _e( 'Toggle navigation', 'demo-theme' ); ?>" aria-expanded="false">
 					<span class="hamburger">
 						<span class="hamburger-line"></span>
 						<span class="hamburger-line"></span>
@@ -65,13 +69,38 @@ if ( ! defined( 'ABSPATH' ) ) {
 					
 					<!-- CTA Button -->
 					<div class="nav-cta">
-						<a href="<?php echo esc_url( home_url( '/join/' ) ); ?>" class="btn btn-primary">
-							<?php _e( 'Join Now', 'gmcc-theme' ); ?>
+						<a href="<?php echo esc_url( home_url( '/membership/#contact-form' ) ); ?>" class="btn btn-primary join-now-header">
+							<?php _e( 'Join Now', 'demo-theme' ); ?>
 						</a>
 					</div>
 				</div>
 			</div>
 		</nav>
 	</header>
+
+	<script>
+		// Handle header Join Now button smooth scroll on membership page
+		document.addEventListener('DOMContentLoaded', function() {
+			const headerJoinNowBtn = document.querySelector('.join-now-header');
+			if (headerJoinNowBtn) {
+				headerJoinNowBtn.addEventListener('click', function(e) {
+					// If we're on the membership page, smooth scroll to form
+					if (window.location.pathname.includes('/membership/')) {
+						e.preventDefault();
+						const contactForm = document.getElementById('contact-form');
+						if (contactForm) {
+							contactForm.scrollIntoView({ behavior: 'smooth', block: 'start' });
+							// Focus first form input
+							const firstInput = contactForm.querySelector('input, textarea, select');
+							if (firstInput) {
+								setTimeout(() => firstInput.focus(), 500);
+							}
+						}
+					}
+					// Otherwise, let the default navigation happen (go to membership page)
+				});
+			}
+		});
+	</script>
 
 	<main id="main-content" class="site-main" role="main">

@@ -1,170 +1,390 @@
 	</main>
 
-	<footer id="site-footer" class="site-footer">
-		<div class="footer-container">
+	<!-- DEMO FOOTER -->
+	<footer id="site-footer" class="demo-footer">
+		<div class="footer-wrapper">
 
-			<!-- Footer Content Grid -->
-			<div class="footer-content">
+			<!-- Footer Top: Brand & Mission -->
+			
 
-				<!-- About Section -->
-				<div class="footer-column footer-about">
-					<h3><?php bloginfo( 'name' ); ?></h3>
-					<p>
-						<?php 
-						$about_text = get_theme_mod( 'gmcc_footer_about_text' );
-						echo esc_html( $about_text ?: __( 'Supporting and promoting Muslim businesses and entrepreneurs throughout Georgia. Building community, fostering growth, and advancing opportunity.', 'gmcc-theme' ) ); 
-						?>
-					</p>
+			<!-- Footer Main: 4 Column Layout -->
+			<div class="footer-main">
+				<div class="container">
+					<div class="footer-grid">
 
-					<!-- Social Media Icons -->
-					<div class="footer-socials">
-						<?php
-						$social_links = array(
-							'facebook' => array(
-								'url'   => get_theme_mod( 'gmcc_social_facebook' ),
-								'label' => 'Facebook',
-								'icon'  => 'f',
-							),
-							'twitter' => array(
-								'url'   => get_theme_mod( 'gmcc_social_twitter' ),
-								'label' => 'Twitter',
-								'icon'  => '𝕏',
-							),
-							'linkedin' => array(
-								'url'   => get_theme_mod( 'gmcc_social_linkedin' ),
-								'label' => 'LinkedIn',
-								'icon'  => 'in',
-							),
-							'instagram' => array(
-								'url'   => get_theme_mod( 'gmcc_social_instagram' ),
-								'label' => 'Instagram',
-								'icon'  => 'ig',
-							),
-						);
+						<!-- Column 1: About -->
+						<div class="footer-col">
+							<h3 class="footer-col-title">About XYZ</h3>
+							<p>XYZ is a professional organization dedicated to fostering business growth, networking opportunities, and community development for entrepreneurs and business leaders in Demo City.</p>
+							<ul class="footer-stats">
+								<li><strong>123+</strong> Active Members</li>
+								<li><strong>5+</strong> Years of Service</li>
+								<li><strong>$100K+</strong> Community Impact</li>
+							</ul>
+						</div>
 
-						foreach ( $social_links as $platform => $link ) {
-							if ( ! empty( $link['url'] ) ) {
-								?>
-								<a 
-									href="<?php echo esc_url( $link['url'] ); ?>"
-									class="social-link"
-									title="<?php echo esc_attr( $link['label'] ); ?>"
-									target="_blank"
-									rel="noopener noreferrer"
-									aria-label="<?php echo esc_attr( sprintf( __( 'Follow %s on %s', 'gmcc-theme' ), bloginfo( 'name' ), $link['label'] ) ); ?>"
-								>
-									<?php echo esc_html( $link['icon'] ); ?>
-								</a>
-								<?php
-							}
-						}
-						?>
+						<!-- Column 2: Quick Navigation -->
+						<div class="footer-col">
+							<h3 class="footer-col-title">Navigation</h3>
+							<ul class="footer-links">
+								<li><a href="<?php echo esc_url( home_url( '/' ) ); ?>">Home</a></li>
+								<li><a href="<?php echo esc_url( home_url( '/about' ) ); ?>">About Us</a></li>
+								<li><a href="<?php echo esc_url( home_url( '/membership' ) ); ?>">Membership</a></li>
+								<li><a href="<?php echo esc_url( home_url( '/events' ) ); ?>">Events</a></li>
+								<li><a href="<?php echo esc_url( home_url( '/blog' ) ); ?>">Blog</a></li>
+								<li><a href="<?php echo esc_url( home_url( '/contact' ) ); ?>">Contact</a></li>
+							</ul>
+						</div>
+
+						<!-- Column 3: Resources -->
+						<div class="footer-col">
+							<h3 class="footer-col-title">Resources</h3>
+							<ul class="footer-links">
+								<li><a href="<?php echo esc_url( home_url( '/member-directory' ) ); ?>">Member Directory</a></li>
+								<li><a href="<?php echo esc_url( home_url( '/business-resources' ) ); ?>">Business Resources</a></li>
+								<li><a href="<?php echo esc_url( home_url( '/events' ) ); ?>">Upcoming Events</a></li>
+								<li><a href="<?php echo esc_url( home_url( '/partnerships' ) ); ?>">Partnerships</a></li>
+								<li><a href="<?php echo esc_url( home_url( '/faq' ) ); ?>">FAQ</a></li>
+								<li><a href="<?php echo esc_url( home_url( '/career' ) ); ?>">Careers</a></li>
+							</ul>
+						</div>
+
+						<!-- Column 4: Contact & Newsletter -->
+						<div class="footer-col">
+							<h3 class="footer-col-title">Get In Touch</h3>
+							<?php
+							$phone = get_theme_mod( 'demo_contact_phone', '(555) 123-4567' );
+							$email = get_theme_mod( 'demo_contact_email', 'info@demo123.com' );
+							$city = get_theme_mod( 'demo_contact_city', 'Demo City, XYZ' );
+							?>
+							<div class="footer-contact-info">
+								<?php if ( ! empty( $phone ) ) : ?>
+									<p>📞 <a href="<?php echo esc_url( 'tel:' . preg_replace( '/[^0-9+]/', '', $phone ) ); ?>"><?php echo esc_html( $phone ); ?></a></p>
+								<?php endif; ?>
+								<?php if ( ! empty( $email ) ) : ?>
+									<p>✉️ <a href="<?php echo esc_url( 'mailto:' . $email ); ?>"><?php echo esc_html( $email ); ?></a></p>
+								<?php endif; ?>
+								<?php if ( ! empty( $city ) ) : ?>
+									<p>📍 <?php echo esc_html( $city ); ?></p>
+								<?php endif; ?>
+							</div>
+
+							<div class="footer-newsletter-signup">
+								<p class="newsletter-label">Stay Updated</p>
+								<form class="newsletter-form" id="footer-newsletter" method="post" action="<?php echo esc_url( admin_url( 'admin-ajax.php' ) ); ?>">
+									<input type="email" name="email" placeholder="Your email" required aria-label="Email address" />
+									<button type="submit">→</button>
+									<input type="hidden" name="action" value="demo_newsletter_signup" />
+									<?php wp_nonce_field( 'demo_newsletter_nonce', 'demo_newsletter_nonce' ); ?>
+								</form>
+							</div>
+						</div>
+
 					</div>
 				</div>
-
-				<!-- Quick Links Section -->
-				<div class="footer-column">
-					<h4><?php _e( 'Quick Links', 'gmcc-theme' ); ?></h4>
-					<?php
-					wp_nav_menu( array(
-						'theme_location'  => 'footer-menu',
-						'menu_class'      => 'footer-links-list',
-						'container'       => false,
-						'fallback_cb'     => 'gmcc_footer_fallback_menu',
-						'depth'           => 1,
-					) );
-					?>
-				</div>
-
-				<!-- Contact Section -->
-				<div class="footer-column">
-					<h4><?php _e( 'Get in Touch', 'gmcc-theme' ); ?></h4>
-					<ul class="footer-contact-list">
-						<?php
-						$phone = get_theme_mod( 'gmcc_contact_phone', '(404) 555-1234' );
-						$email = get_theme_mod( 'gmcc_contact_email', 'info@georgiamuslim.org' );
-						$city = get_theme_mod( 'gmcc_contact_city', 'Atlanta, Georgia' );
-						?>
-
-						<?php if ( ! empty( $phone ) ) : ?>
-							<li>
-								<svg class="footer-contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-									<path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
-								</svg>
-								<a href="<?php echo esc_url( 'tel:' . preg_replace( '/[^0-9+]/', '', $phone ) ); ?>">
-									<?php echo esc_html( $phone ); ?>
-								</a>
-							</li>
-						<?php endif; ?>
-
-						<?php if ( ! empty( $email ) ) : ?>
-							<li>
-								<svg class="footer-contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-									<rect x="2" y="4" width="20" height="16" rx="2"/>
-									<path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
-								</svg>
-								<a href="<?php echo esc_url( 'mailto:' . $email ); ?>">
-									<?php echo esc_html( $email ); ?>
-								</a>
-							</li>
-						<?php endif; ?>
-
-						<?php if ( ! empty( $city ) ) : ?>
-							<li>
-								<svg class="footer-contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-									<path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
-									<circle cx="12" cy="10" r="3"></circle>
-								</svg>
-								<?php echo esc_html( $city ); ?>
-							</li>
-						<?php endif; ?>
-					</ul>
-				</div>
-
-				<!-- Newsletter Signup -->
-				<div class="footer-column">
-					<div class="footer-newsletter">
-						<h3><?php _e( 'Newsletter', 'gmcc-theme' ); ?></h3>
-						<p><?php _e( 'Get the latest updates and news delivered to your inbox.', 'gmcc-theme' ); ?></p>
-
-						<form class="newsletter-form" id="footer-newsletter" method="post" action="<?php echo esc_url( admin_url( 'admin-ajax.php' ) ); ?>">
-							<input
-								type="email"
-								name="email"
-								placeholder="<?php esc_attr_e( 'Enter your email', 'gmcc-theme' ); ?>"
-								required
-								aria-label="<?php esc_attr_e( 'Email address', 'gmcc-theme' ); ?>"
-							/>
-							<button type="submit">
-								<?php _e( 'Subscribe', 'gmcc-theme' ); ?>
-							</button>
-							<input type="hidden" name="action" value="gmcc_newsletter_signup" />
-							<?php wp_nonce_field( 'gmcc_newsletter_nonce', 'gmcc_newsletter_nonce' ); ?>
-							<small style="color: rgba(255, 255, 255, 0.5); font-size: var(--fs-tiny); margin-top: var(--space-s);">
-								<?php _e( 'We respect your privacy.', 'gmcc-theme' ); ?>
-							</small>
-						</form>
-					</div>
-				</div>
-
 			</div>
 
-			<!-- Footer Divider -->
-			<hr class="footer-divider">
-
-			<!-- Footer Bottom -->
+			<!-- Footer Bottom: Copyright & Legal -->
 			<div class="footer-bottom">
-				<div class="footer-bottom-content">
-					<p>&copy; <?php echo date( 'Y' ); ?> <strong><?php bloginfo( 'name' ); ?></strong>. <?php _e( 'All rights reserved.', 'gmcc-theme' ); ?></p>
-					<nav class="footer-bottom-links" aria-label="<?php esc_attr_e( 'Footer Links', 'gmcc-theme' ); ?>">
-						<a href="<?php echo esc_url( home_url( '/privacy-policy' ) ); ?>"><?php _e( 'Privacy Policy', 'gmcc-theme' ); ?></a>
-						<a href="<?php echo esc_url( home_url( '/terms' ) ); ?>"><?php _e( 'Terms of Service', 'gmcc-theme' ); ?></a>
-						<a href="<?php echo esc_url( home_url( '/contact' ) ); ?>"><?php _e( 'Contact Us', 'gmcc-theme' ); ?></a>
-					</nav>
+				<div class="container">
+					<div class="footer-bottom-wrapper">
+						<div class="footer-copyright">
+							<p style="font-size: 1.1rem; font-weight: 600; margin-bottom: 0.5rem;">&copy; <?php echo date( 'Y' ); ?> XYZ• All rights reserved</p>
+							<p style="font-size: 1.2rem; font-weight: 700; color: #d4a574; margin: 0;">
+							<a href="https://neubyte.tech" target="_blank" rel="noopener noreferrer" style="color: #d4a574; text-decoration: none; transition: color 0.3s ease;">Powered by neubyte.tech</a>
+						</p>
+						</div>
+						<nav class="footer-legal-links">
+							<a href="<?php echo esc_url( home_url( '/privacy-policy' ) ); ?>">Privacy Policy</a>
+							<span class="divider">•</span>
+							<a href="<?php echo esc_url( home_url( '/terms' ) ); ?>">Terms of Service</a>
+							<span class="divider">•</span>
+							<a href="<?php echo esc_url( home_url( '/contact' ) ); ?>">Support</a>
+						</nav>
+					</div>
 				</div>
 			</div>
 
 		</div>
+
+		<style>
+			.demo-footer {
+				background: #000;
+				color: #fff;
+				font-family: 'Inter', sans-serif;
+			}
+
+			.footer-wrapper {
+				display: flex;
+				flex-direction: column;
+			}
+
+			.footer-top {
+				background: #000;
+				padding: 3rem 0;
+				border-bottom: 2px solid rgba(255, 255, 255, 0.2);
+			}
+
+			.footer-brand-section {
+				max-width: 500px;
+			}
+
+			.footer-brand {
+				font-size: 2.5rem;
+				margin-bottom: 0.5rem;
+				color: #fff;
+				font-weight: 700;
+			}
+
+			.brand-tagline {
+				font-size: 1.1rem;
+				color: #fff;
+				font-weight: 500;
+				margin-bottom: 1rem;
+			}
+
+			.brand-mission {
+				font-size: 0.95rem;
+				color: rgba(255, 255, 255, 0.9);
+				line-height: 1.6;
+				margin-bottom: 1.5rem;
+			}
+
+			.footer-social-links {
+				display: flex;
+				gap: 1rem;
+				margin-top: 1.5rem;
+			}
+
+			.social-btn {
+				display: inline-flex;
+				align-items: center;
+				justify-content: center;
+				width: 45px;
+				height: 45px;
+				background: rgba(212, 165, 116, 0.2);
+				border: 2px solid #d4a574;
+				border-radius: 50%;
+				font-size: 1.3rem;
+				transition: all 0.3s ease;
+				text-decoration: none;
+			}
+
+			.social-btn:hover {
+				background: #d4a574;
+				transform: translateY(-3px);
+			}
+
+			.footer-main {
+				padding: 3rem 0;
+			}
+
+			.footer-grid {
+				display: grid;
+				grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+				gap: 3rem;
+			}
+
+			.footer-col {
+				flex: 1;
+			}
+
+			.footer-col-title {
+				font-size: 1.2rem;
+				font-weight: 600;
+				margin-bottom: 1.5rem;
+				color: #d4a574;
+				border-bottom: 2px solid #d4a574;
+				padding-bottom: 0.75rem;
+			}
+
+			.footer-col p {
+				font-size: 0.95rem;
+				line-height: 1.7;
+				color: rgba(255, 255, 255, 0.85);
+				margin-bottom: 1rem;
+			}
+
+			.footer-stats {
+				list-style: none;
+				padding: 0;
+				margin-top: 1.5rem;
+			}
+
+			.footer-stats li {
+				font-size: 0.9rem;
+				padding: 0.5rem 0;
+				color: rgba(255, 255, 255, 0.8);
+			}
+
+			.footer-stats strong {
+				color: #d4a574;
+				font-weight: 600;
+			}
+
+			.footer-links {
+				list-style: none;
+				padding: 0;
+				margin: 0;
+			}
+
+			.footer-links li {
+				margin-bottom: 0.8rem;
+			}
+
+			.footer-links a {
+				color: rgba(255, 255, 255, 0.85);
+				text-decoration: none;
+				font-size: 0.95rem;
+				transition: color 0.3s ease;
+				display: inline-flex;
+				align-items: center;
+				gap: 0.5rem;
+			}
+
+			.footer-links a:before {
+				content: '→';
+				opacity: 0;
+				transition: all 0.3s ease;
+				margin-right: -0.5rem;
+			}
+
+			.footer-links a:hover {
+				color: #d4a574;
+			}
+
+			.footer-links a:hover:before {
+				opacity: 1;
+				margin-right: 0;
+			}
+
+			.footer-contact-info {
+				margin-bottom: 2rem;
+			}
+
+			.footer-contact-info p {
+				font-size: 0.9rem;
+				margin-bottom: 0.75rem;
+				display: flex;
+				align-items: center;
+				gap: 0.75rem;
+			}
+
+			.footer-contact-info a {
+				color: #d4a574;
+				text-decoration: none;
+				transition: color 0.3s ease;
+			}
+
+			.footer-contact-info a:hover {
+				color: #fff;
+			}
+
+			.footer-newsletter-signup {
+				background: rgba(212, 165, 116, 0.1);
+				padding: 1.5rem;
+				border-radius: 8px;
+			}
+
+			.newsletter-label {
+				font-size: 0.9rem;
+				font-weight: 600;
+				color: #d4a574;
+				margin-bottom: 1rem;
+				margin-top: 0;
+			}
+
+			.newsletter-form {
+				display: flex;
+				gap: 0.5rem;
+			}
+
+			.newsletter-form input {
+				flex: 1;
+				padding: 0.75rem;
+				border: none;
+				border-radius: 4px;
+				font-size: 0.9rem;
+			}
+
+			.newsletter-form button {
+				background: #d4a574;
+				color: #1a5f3f;
+				border: none;
+				padding: 0.75rem 1.25rem;
+				border-radius: 4px;
+				cursor: pointer;
+				font-weight: 600;
+				transition: all 0.3s ease;
+			}
+
+			.newsletter-form button:hover {
+				background: #fff;
+				transform: translateX(3px);
+			}
+
+			.footer-bottom {
+				background: rgba(0, 0, 0, 0.2);
+				padding: 2rem 0;
+				border-top: 1px solid rgba(212, 165, 116, 0.2);
+			}
+
+			.footer-bottom-wrapper {
+				display: flex;
+				justify-content: space-between;
+				align-items: center;
+				flex-wrap: wrap;
+				gap: 2rem;
+			}
+
+			.footer-copyright p {
+				margin: 0;
+				font-size: 0.9rem;
+				color: white;
+			}
+
+			.footer-legal-links {
+				display: flex;
+				gap: 1.5rem;
+				align-items: center;
+			}
+
+			.footer-legal-links a {
+				color: rgba(255, 255, 255, 0.8);
+				text-decoration: none;
+				font-size: 0.9rem;
+				transition: color 0.3s ease;
+			}
+
+			.footer-legal-links a:hover {
+				color: #d4a574;
+			}
+
+			.footer-legal-links .divider {
+				color: rgba(212, 165, 116, 0.5);
+			}
+
+			/* Responsive */
+			@media (max-width: 768px) {
+				.footer-brand {
+					font-size: 1.8rem;
+				}
+
+				.footer-grid {
+					grid-template-columns: 1fr;
+					gap: 2rem;
+				}
+
+				.footer-bottom-wrapper {
+					flex-direction: column;
+					text-align: center;
+				}
+
+				.footer-legal-links {
+					justify-content: center;
+				}
+			}
+		</style>
 	</footer>
 
 	<?php wp_footer(); ?>

@@ -4,7 +4,7 @@
  *
  * Template Name: About
  *
- * @package GMCC_Theme
+ * @package DEMO_Theme
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -19,15 +19,14 @@ get_header();
 	<div class="container">
 		<div class="row align-items-center">
 			<div class="col-lg-8">
-				<h1 class="display-4 fw-bold mb-4"><?php the_title(); ?></h1>
+				<h1 class="display-4 fw-bold mb-4" style="color: white;"><?php the_title(); ?></h1>
 				<p class="lead mb-4">
-					<?php echo esc_html( get_the_excerpt() ?: 'Empowering Muslim businesses and entrepreneurs across Georgia with resources, networking, and advocacy.' ); ?>
+					<?php echo esc_html( get_the_excerpt() ?: 'Empowering businesses and entrepreneurs with resources, networking, and advocacy.' ); ?>
 				</p>
 				<a href="#mission" class="btn btn-light btn-lg">Learn More</a>
 			</div>
 			<div class="col-lg-4 text-center">
 				<div style="background: rgba(255,255,255,0.1); padding: var(--space-2xl); border-radius: var(--radius-lg);">
-					<h3 class="h5">Georgia Muslim Chamber of Commerce</h3>
 					<p>Building stronger communities through business excellence</p>
 				</div>
 			</div>
@@ -46,7 +45,7 @@ get_header();
 					<div class="col-lg-6 mb-4 mb-lg-0">
 						<h2 class="section-title">Our Mission</h2>
 						<p class="lead">
-							To foster economic growth, promote community development, and advance the interests of Muslim-owned businesses throughout Georgia.
+							To foster economic growth, promote community development, and advance the interests of businesses throughout the region.
 						</p>
 						<p>
 							We believe in creating a thriving ecosystem where entrepreneurs can connect, collaborate, and achieve their goals while building a stronger, more inclusive community.
@@ -61,7 +60,7 @@ get_header();
 					<div class="col-lg-6">
 						<div class="card h-100 border-0 shadow-lg">
 							<div class="card-body p-4">
-								<h3 class="h4 mb-3">Why Choose GMCC?</h3>
+								<h3 class="h4 mb-3">Why Choose Us?</h3>
 								<div class="row">
 									<div class="col-6 mb-3">
 										<div class="text-center">
@@ -192,7 +191,7 @@ get_header();
 			<!-- CTA Section -->
 			<section class="section bg-primary-color text-white text-center py-5">
 				<h2>Ready to Join Our Community?</h2>
-				<p class="mb-4">Become part of a vibrant network of Muslim entrepreneurs and businesses in Georgia.</p>
+				<p class="mb-4">Become part of a vibrant network of entrepreneurs and businesses.</p>
 				<a href="<?php echo esc_url( home_url( '/join/' ) ); ?>" class="btn btn-secondary btn-lg">Become a Member Today</a>
 			</section>
 

@@ -1,0 +1,349 @@
+/* Membership Plans Responsive Design */
+
+/* Mobile Devices (320px - 575px) */
+@media (max-width: 575px) {
+    .membership-plans-section {
+        padding: 40px 0 !important;
+    }
+    
+    .membership-plans-section .container {
+        padding: 0 15px;
+    }
+    
+    .membership-plans-section .section-title {
+        font-size: 28px !important;
+        margin-bottom: 15px;
+    }
+    
+    .membership-plans-section .section-subtitle {
+        font-size: 16px !important;
+        margin-bottom: 30px;
+    }
+    
+    /* Plan Cards Stack Vertically */
+    .membership-plans-section .row {
+        gap: 20px;
+    }
+    
+    .membership-plans-section .col-lg-4,
+    .membership-plans-section .col-md-6 {
+        width: 100% !important;
+        max-width: 100%;
+        flex: 0 0 100%;
+    }
+    
+    .plan-card {
+        margin-bottom: 0;
+        border-radius: 12px !important;
+        overflow: hidden;
+        box-shadow: 0 8px 25px rgba(0,0,0,0.1) !important;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    
+    .plan-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 12px 35px rgba(0,0,0,0.15) !important;
+    }
+    
+    /* Plan Header */
+    .plan-card .card-header {
+        padding: 20px 15px !important;
+        text-align: center;
+        position: relative;
+    }
+    
+    .plan-card .card-header h3 {
+        font-size: 22px !important;
+        margin-bottom: 10px;
+        margin-top: 15px;
+    }
+    
+    .plan-price {
+        margin-top: 10px !important;
+    }
+    
+    .plan-price .currency {
+        font-size: 18px !important;
+        vertical-align: super;
+    }
+    
+    .plan-price .amount {
+        font-size: 32px !important;
+        font-weight: 700;
+    }
+    
+    .plan-price .period {
+        font-size: 14px !important;
+        opacity: 0.8;
+    }
+    
+    /* Popular Badge */
+    .popular-badge {
+        position: absolute;
+        top: 5px;
+        right: 10px;
+        background: #ff6b6b;
+        color: white;
+        padding: 4px 10px;
+        border-radius: 20px;
+        font-size: 10px;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        box-shadow: 0 4px 12px rgba(255, 107, 107, 0.3);
+        z-index: 10;
+    }
+    
+    /* Plan Body */
+    .plan-card .card-body {
+        padding: 20px 15px !important;
+    }
+    
+    .plan-features {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+    
+    .plan-features li {
+        padding: 12px 0;
+        font-size: 14px;
+        line-height: 1.5;
+        border-bottom: 1px solid rgba(0,0,0,0.05);
+        display: flex;
+        align-items: flex-start;
+    }
+    
+    .plan-features li:last-child {
+        border-bottom: none;
+    }
+    
+    .plan-features li i {
+        margin-top: 2px;
+        margin-right: 10px;
+        flex-shrink: 0;
+        font-size: 14px;
+    }
+    
+    /* Plan Footer */
+    .plan-card .card-footer {
+        padding: 20px 15px !important;
+        background: #f8f9fa !important;
+    }
+    
+    .join-now-btn {
+        padding: 15px 20px !important;
+        font-size: 16px !important;
+        font-weight: 600;
+        border-radius: 8px;
+        width: 100%;
+        transition: all 0.3s ease;
+        border: none;
+        cursor: pointer;
+    }
+    
+    .join-now-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+    
+    /* Featured Plan Highlight */
+    .featured-plan {
+        position: relative;
+        border: 2px solid var(--color-primary) !important;
+        transform: scale(1.02);
+    }
+    
+    /* Bottom Info */
+    .membership-plans-section .text-center.mt-4 {
+        margin-top: 30px !important;
+        padding: 0 15px;
+    }
+    
+    .membership-plans-section .text-center.mt-4 p {
+        font-size: 14px;
+        line-height: 1.6;
+        color: #6c757d;
+    }
+}
+
+/* Small Tablets (576px - 767px) */
+@media (min-width: 576px) and (max-width: 767px) {
+    .membership-plans-section {
+        padding: 50px 0 !important;
+    }
+    
+    .membership-plans-section .section-title {
+        font-size: 32px !important;
+    }
+    
+    .membership-plans-section .section-subtitle {
+        font-size: 17px !important;
+    }
+    
+    .membership-plans-section .row {
+        gap: 25px;
+    }
+    
+    .plan-card {
+        margin-bottom: 0;
+    }
+    
+    .plan-card .card-header {
+        padding: 25px 20px !important;
+    }
+    
+    .plan-card .card-body {
+        padding: 25px 20px !important;
+    }
+    
+    .plan-card .card-footer {
+        padding: 25px 20px !important;
+    }
+    
+    .plan-features li {
+        font-size: 15px;
+        padding: 14px 0;
+    }
+    
+    .plan-price .amount {
+        font-size: 36px !important;
+    }
+}
+
+/* Large Tablets (768px - 991px) */
+@media (min-width: 768px) and (max-width: 991px) {
+    .membership-plans-section {
+        padding: 60px 0 !important;
+    }
+    
+    .membership-plans-section .section-title {
+        font-size: 36px !important;
+    }
+    
+    .membership-plans-section .section-subtitle {
+        font-size: 18px !important;
+    }
+    
+    .plan-card {
+        margin-bottom: 30px;
+    }
+    
+    .plan-card .card-header {
+        padding: 30px 25px !important;
+    }
+    
+    .plan-card .card-body {
+        padding: 30px 25px !important;
+    }
+    
+    .plan-card .card-footer {
+        padding: 30px 25px !important;
+    }
+    
+    .plan-features li {
+        font-size: 15px;
+        padding: 15px 0;
+    }
+    
+    .plan-price .amount {
+        font-size: 40px !important;
+    }
+}
+
+/* Landscape Mobile Fixes */
+@media (max-width: 575px) and (orientation: landscape) {
+    .membership-plans-section {
+        padding: 30px 0 !important;
+    }
+    
+    .membership-plans-section .row {
+        gap: 15px;
+    }
+    
+    .plan-card {
+        margin-bottom: 0;
+    }
+    
+    .plan-card .card-header {
+        padding: 15px !important;
+    }
+    
+    .plan-card .card-body {
+        padding: 15px !important;
+    }
+    
+    .plan-card .card-footer {
+        padding: 15px !important;
+    }
+    
+    .plan-features li {
+        padding: 8px 0;
+        font-size: 13px;
+    }
+    
+    .plan-price .amount {
+        font-size: 28px !important;
+    }
+    
+    .join-now-btn {
+        padding: 12px 20px !important;
+        font-size: 15px !important;
+    }
+}
+
+/* Touch Device Optimizations */
+@media (hover: none) and (pointer: coarse) {
+    .plan-card {
+        transition: none;
+    }
+    
+    .plan-card:hover {
+        transform: none;
+        box-shadow: 0 8px 25px rgba(0,0,0,0.1) !important;
+    }
+    
+    .join-now-btn {
+        transition: none;
+    }
+    
+    .join-now-btn:hover {
+        transform: none;
+    }
+    
+    .join-now-btn:active {
+        transform: scale(0.98);
+        transition: transform 0.1s ease;
+    }
+}
+
+/* High DPI/Retina Displays */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+    .plan-card {
+        box-shadow: 0 8px 30px rgba(0,0,0,0.12) !important;
+    }
+    
+    .featured-plan {
+        box-shadow: 0 12px 40px rgba(0,0,0,0.15) !important;
+    }
+}
+
+/* Dark Mode Support (if enabled) */
+@media (prefers-color-scheme: dark) {
+    .membership-plans-section {
+        background: #1a1a1a !important;
+    }
+    
+    .plan-card {
+        background: #2d2d2d !important;
+        color: #ffffff !important;
+    }
+    
+    .plan-card .card-footer {
+        background: #252525 !important;
+    }
+    
+    .plan-features li {
+        border-bottom-color: rgba(255,255,255,0.1) !important;
+    }
+}

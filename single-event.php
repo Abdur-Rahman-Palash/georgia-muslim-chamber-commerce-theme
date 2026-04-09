@@ -4,7 +4,7 @@
  *
  * Template for displaying individual event details
  *
- * @package GMCC_Theme
+ * @package DEMO_Theme
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -43,8 +43,8 @@ $speaker_info = get_post_meta( get_the_ID(), 'speaker_info', true );
 			<!-- Breadcrumb -->
 			<nav aria-label="Breadcrumb" style="margin-bottom: var(--space-l);">
 				<ol class="breadcrumb">
-					<li class="breadcrumb-item"><a href="<?php echo esc_url( home_url( '/' ) ); ?>"><?php _e( 'Home', 'gmcc-theme' ); ?></a></li>
-					<li class="breadcrumb-item"><a href="<?php echo esc_url( home_url( '/events/' ) ); ?>"><?php _e( 'Events', 'gmcc-theme' ); ?></a></li>
+					<li class="breadcrumb-item"><a href="<?php echo esc_url( home_url( '/' ) ); ?>"><?php _e( 'Home', 'demo-theme' ); ?></a></li>
+					<li class="breadcrumb-item"><a href="<?php echo esc_url( home_url( '/events/' ) ); ?>"><?php _e( 'Events', 'demo-theme' ); ?></a></li>
 					<li class="breadcrumb-item active"><?php the_title(); ?></li>
 				</ol>
 			</nav>
@@ -72,7 +72,7 @@ $speaker_info = get_post_meta( get_the_ID(), 'speaker_info', true );
 				<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: var(--space-l); margin-bottom: var(--space-2xl);">
 					<?php if ( $event_date ) : ?>
 						<div class="info-card" style="padding: var(--space-l); background: var(--color-gray-50); border-radius: var(--radius-lg); border-left: 4px solid var(--color-accent);">
-							<p style="font-size: var(--fs-small); color: var(--color-gray-500); text-transform: uppercase; font-weight: var(--fw-bold); letter-spacing: 0.5px; margin-bottom: var(--space-s);">📅 <?php _e( 'Date', 'gmcc-theme' ); ?></p>
+							<p style="font-size: var(--fs-small); color: var(--color-gray-500); text-transform: uppercase; font-weight: var(--fw-bold); letter-spacing: 0.5px; margin-bottom: var(--space-s);">📅 <?php _e( 'Date', 'demo-theme' ); ?></p>
 							<p style="font-size: var(--fs-body-lg); font-weight: var(--fw-bold); color: var(--color-primary); margin: 0;">
 								<?php echo esc_html( date_i18n( 'l, F j, Y', $event_date ) ); ?>
 							</p>
@@ -81,7 +81,7 @@ $speaker_info = get_post_meta( get_the_ID(), 'speaker_info', true );
 
 					<?php if ( $event_time ) : ?>
 						<div class="info-card" style="padding: var(--space-l); background: var(--color-gray-50); border-radius: var(--radius-lg); border-left: 4px solid var(--color-accent);">
-							<p style="font-size: var(--fs-small); color: var(--color-gray-500); text-transform: uppercase; font-weight: var(--fw-bold); letter-spacing: 0.5px; margin-bottom: var(--space-s);">🕐 <?php _e( 'Time', 'gmcc-theme' ); ?></p>
+							<p style="font-size: var(--fs-small); color: var(--color-gray-500); text-transform: uppercase; font-weight: var(--fw-bold); letter-spacing: 0.5px; margin-bottom: var(--space-s);">🕐 <?php _e( 'Time', 'demo-theme' ); ?></p>
 							<p style="font-size: var(--fs-body-lg); font-weight: var(--fw-bold); color: var(--color-primary); margin: 0;">
 								<?php 
 								echo esc_html( date_i18n( 'g:i a', strtotime( $event_time ) ) );
@@ -95,7 +95,7 @@ $speaker_info = get_post_meta( get_the_ID(), 'speaker_info', true );
 
 					<?php if ( $event_location ) : ?>
 						<div class="info-card" style="padding: var(--space-l); background: var(--color-gray-50); border-radius: var(--radius-lg); border-left: 4px solid var(--color-accent);">
-							<p style="font-size: var(--fs-small); color: var(--color-gray-500); text-transform: uppercase; font-weight: var(--fw-bold); letter-spacing: 0.5px; margin-bottom: var(--space-s);">📍 <?php _e( 'Location', 'gmcc-theme' ); ?></p>
+							<p style="font-size: var(--fs-small); color: var(--color-gray-500); text-transform: uppercase; font-weight: var(--fw-bold); letter-spacing: 0.5px; margin-bottom: var(--space-s);">📍 <?php _e( 'Location', 'demo-theme' ); ?></p>
 							<p style="font-size: var(--fs-body-lg); font-weight: var(--fw-bold); color: var(--color-primary); margin: 0;">
 								<?php echo esc_html( $event_location ); ?>
 							</p>
@@ -111,14 +111,14 @@ $speaker_info = get_post_meta( get_the_ID(), 'speaker_info', true );
 				<!-- Speaker Info -->
 				<?php if ( $speaker_info ) : ?>
 					<div style="background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-light) 100%); color: var(--color-white); padding: var(--space-2xl); border-radius: var(--radius-lg); margin-bottom: var(--space-2xl);">
-						<h3 style="color: var(--color-white); margin-bottom: var(--space-l);"><?php _e( 'Featured Speaker', 'gmcc-theme' ); ?></h3>
+						<h3 style="color: var(--color-white); margin-bottom: var(--space-l);"><?php _e( 'Featured Speaker', 'demo-theme' ); ?></h3>
 						<?php echo wp_kses_post( $speaker_info ); ?>
 					</div>
 				<?php endif; ?>
 
 				<!-- Share Section -->
 				<div style="border-top: 2px solid var(--color-gray-100); padding-top: var(--space-l);">
-					<h4 style="margin-bottom: var(--space-m);"><?php _e( 'Share this event', 'gmcc-theme' ); ?></h4>
+					<h4 style="margin-bottom: var(--space-m);"><?php _e( 'Share this event', 'demo-theme' ); ?></h4>
 					<div style="display: flex; gap: var(--space-m);">
 						<a href="https://www.facebook.com/sharer/sharer.php?u=<?php echo esc_url( get_permalink() ); ?>" class="btn btn-outline" target="_blank" rel="noopener noreferrer">Facebook</a>
 						<a href="https://twitter.com/intent/tweet?url=<?php echo esc_url( get_permalink() ); ?>&text=<?php echo esc_attr( get_the_title() ); ?>" class="btn btn-outline" target="_blank" rel="noopener noreferrer">Twitter</a>
@@ -131,13 +131,13 @@ $speaker_info = get_post_meta( get_the_ID(), 'speaker_info', true );
 			<aside class="event-single-sidebar">
 				<!-- Registration Card -->
 				<div class="sidebar-card" style="background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-light) 100%); color: var(--color-white); padding: var(--space-2xl); border-radius: var(--radius-lg); text-align: center;">
-					<h3 style="color: var(--color-white); margin-bottom: var(--space-l);"><?php _e( 'Register for Event', 'gmcc-theme' ); ?></h3>
+					<h3 style="color: var(--color-white); margin-bottom: var(--space-l);"><?php _e( 'Register for Event', 'demo-theme' ); ?></h3>
 
 					<?php if ( $seats_available ) : ?>
 						<p style="font-size: var(--fs-small); margin-bottom: var(--space-l); opacity: 0.9;">
 							<?php 
 							echo sprintf(
-								_n( '%d seat available', '%d seats available', $seats_available, 'gmcc-theme' ),
+								_n( '%d seat available', '%d seats available', $seats_available, 'demo-theme' ),
 								intval( $seats_available )
 							);
 							?>
@@ -146,20 +146,20 @@ $speaker_info = get_post_meta( get_the_ID(), 'speaker_info', true );
 
 					<?php if ( $registration_url ) : ?>
 						<a href="<?php echo esc_url( $registration_url ); ?>" class="btn btn-light" target="_blank" rel="noopener noreferrer" style="width: 100%;">
-							<?php _e( 'Register Now', 'gmcc-theme' ); ?>
+							<?php _e( 'Register Now', 'demo-theme' ); ?>
 						</a>
 					<?php else : ?>
-						<p style="font-style: italic; opacity: 0.8;"><?php _e( 'Registration coming soon', 'gmcc-theme' ); ?></p>
+						<p style="font-style: italic; opacity: 0.8;"><?php _e( 'Registration coming soon', 'demo-theme' ); ?></p>
 					<?php endif; ?>
 				</div>
 
 				<!-- Event Info Box -->
 				<div class="sidebar-card" style="border: 2px solid var(--color-gray-100); padding: var(--space-l); border-radius: var(--radius-lg); margin-top: var(--space-l);">
-					<h4 style="color: var(--color-primary); margin-bottom: var(--space-l);"><?php _e( 'Event Details', 'gmcc-theme' ); ?></h4>
+					<h4 style="color: var(--color-primary); margin-bottom: var(--space-l);"><?php _e( 'Event Details', 'demo-theme' ); ?></h4>
 
 					<?php if ( $event_organizer ) : ?>
 						<div style="margin-bottom: var(--space-m); padding-bottom: var(--space-m); border-bottom: 1px solid var(--color-gray-200);">
-							<p style="font-size: var(--fs-small); color: var(--color-gray-500); font-weight: var(--fw-bold); margin-bottom: var(--space-s);"><?php _e( 'Organizer', 'gmcc-theme' ); ?></p>
+							<p style="font-size: var(--fs-small); color: var(--color-gray-500); font-weight: var(--fw-bold); margin-bottom: var(--space-s);"><?php _e( 'Organizer', 'demo-theme' ); ?></p>
 							<p style="margin: 0;">
 								<?php echo wp_kses_post( $event_organizer ); ?>
 							</p>
@@ -168,7 +168,7 @@ $speaker_info = get_post_meta( get_the_ID(), 'speaker_info', true );
 
 					<?php if ( $event_venue ) : ?>
 						<div style="margin-bottom: var(--space-m); padding-bottom: var(--space-m); border-bottom: 1px solid var(--color-gray-200);">
-							<p style="font-size: var(--fs-small); color: var(--color-gray-500); font-weight: var(--fw-bold); margin-bottom: var(--space-s);"><?php _e( 'Venue', 'gmcc-theme' ); ?></p>
+							<p style="font-size: var(--fs-small); color: var(--color-gray-500); font-weight: var(--fw-bold); margin-bottom: var(--space-s);"><?php _e( 'Venue', 'demo-theme' ); ?></p>
 							<p style="margin: 0;">
 								<?php echo wp_kses_post( $event_venue ); ?>
 							</p>
@@ -178,7 +178,7 @@ $speaker_info = get_post_meta( get_the_ID(), 'speaker_info', true );
 					<!-- Category -->
 					<?php if ( $event_category ) : ?>
 						<div>
-							<p style="font-size: var(--fs-small); color: var(--color-gray-500); font-weight: var(--fw-bold); margin-bottom: var(--space-s);"><?php _e( 'Category', 'gmcc-theme' ); ?></p>
+							<p style="font-size: var(--fs-small); color: var(--color-gray-500); font-weight: var(--fw-bold); margin-bottom: var(--space-s);"><?php _e( 'Category', 'demo-theme' ); ?></p>
 							<p class="event-category">
 								<?php echo esc_html( ucfirst( $event_category ) ); ?>
 							</p>
@@ -188,7 +188,7 @@ $speaker_info = get_post_meta( get_the_ID(), 'speaker_info', true );
 
 				<!-- Related Events -->
 				<div class="sidebar-card" style="border: 2px solid var(--color-gray-100); padding: var(--space-l); border-radius: var(--radius-lg); margin-top: var(--space-l);">
-					<h4 style="color: var(--color-primary); margin-bottom: var(--space-l);"><?php _e( 'More Events', 'gmcc-theme' ); ?></h4>
+					<h4 style="color: var(--color-primary); margin-bottom: var(--space-l);"><?php _e( 'More Events', 'demo-theme' ); ?></h4>
 					
 					<?php
 					$related_args = array(
@@ -231,7 +231,7 @@ $speaker_info = get_post_meta( get_the_ID(), 'speaker_info', true );
 						}
 						wp_reset_postdata();
 					} else {
-						echo '<p style="font-size: var(--fs-small); color: var(--color-gray-500);">' . esc_html__( 'No other upcoming events', 'gmcc-theme' ) . '</p>';
+						echo '<p style="font-size: var(--fs-small); color: var(--color-gray-500);">' . esc_html__( 'No other upcoming events', 'demo-theme' ) . '</p>';
 					}
 					?>
 				</div>

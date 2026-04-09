@@ -1,8 +1,8 @@
-# Georgia Muslim Chamber of Commerce - WordPress Theme Documentation
+# DEMO Theme - WordPress Theme Documentation
 
 ## Overview
 
-This is a professional, modern WordPress theme built specifically for the Georgia Muslim Chamber of Commerce. The theme emphasizes:
+This is a professional, modern WordPress theme built specifically for business organizations. The theme emphasizes:
 
 - **Professional Design**: Clean, minimal interface with trust-building colors
 - **Easy Content Management**: No coding required - WordPress dashboard handles everything
@@ -103,14 +103,14 @@ Special homepage template (`page-homepage.php`) includes:
 ## File Structure
 
 ```
-Georgia Muslim Chamber of Commerce/
+DEMO Theme/
 ├── index.php                 # Main template
 ├── header.php                # Site header (navigation)
 ├── footer.php                # Site footer
 ├── functions.php             # Theme setup, hooks, custom post types
 ├── style.css                 # Main stylesheet + theme header
-├── single-gmcc_event.php     # Single event page
-├── archive-gmcc_event.php    # Events listing page
+├── single-demo_event.php     # Single event page
+├── archive-demo_event.php    # Events listing page
 ├── page-homepage.php         # Homepage template
 ├── css/
 │   ├── bootstrap.min.css     # Bootstrap framework
@@ -128,13 +128,13 @@ Georgia Muslim Chamber of Commerce/
 
 ### Step 1: Activate Theme
 1. Go to WordPress Admin → Appearance → Themes
-2. Find "Georgia Muslim Chamber of Commerce"
+2. Find "DEMO Theme"
 3. Click "Activate"
 
 ### Step 2: Configure Basic Settings
 1. Go to Settings → General
-   - Site Title: "Georgia Muslim Chamber of Commerce"
-   - Tagline: "Supporting Muslim Businesses in Georgia"
+   - Site Title: "DEMO Organization"
+   - Tagline: "Empowering businesses and entrepreneurs"
    - Site URL & WordPress URL should be correct
 
 2. Go to Settings → Permalinks
@@ -204,7 +204,7 @@ Edit `footer.php` lines 40-54:
 Edit `footer.php` or `header.php`:
 ```php
 <a href="tel:+14045551234">PHONE_NUMBER</a>
-<a href="mailto:info@georgiamuslimc.org">EMAIL</a>
+<a href="mailto:info@demo123.com">EMAIL</a>
 ```
 
 ### Customize Homepage
@@ -230,8 +230,8 @@ Add to `css/custom.css`:
 WordPress uses this order to display content:
 
 1. **Homepage** → `page-homepage.php`
-2. **Single Event** → `single-gmcc_event.php`
-3. **Event Archive** → `archive-gmcc_event.php`
+2. **Single Event** → `single-demo_event.php`
+3. **Event Archive** → `archive-demo_event.php`
 4. **Single Post/Page** → `index.php` + `template-parts/content.php`
 5. **Search/Archives** → `index.php`
 6. **No Results** → `template-parts/content-none.php`

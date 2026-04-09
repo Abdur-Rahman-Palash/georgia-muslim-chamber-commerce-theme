@@ -1,15 +1,15 @@
 /*
-Theme Name: Georgia Muslim Chamber of Commerce
-Theme URI: https://georgiamuslimc.org
-Author: Georgia Muslim Chamber of Commerce
-Author URI: https://georgiamuslimc.org
-Description: Professional, accessible WordPress theme for Georgia Muslim Chamber of Commerce business website
+Theme Name: DEMO Theme
+Theme URI: https://demo123.com
+Author: DEMO Organization
+Author URI: https://demo123.com
+Description: Professional, accessible WordPress theme for business website
 Version: 1.0.0
 Requires at least: 5.9
 Requires PHP: 7.4
 License: GPL v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
-Text Domain: gmcc-theme
+Text Domain: demo-theme
 Domain Path: /languages
 Tags: business, professional, minimal, bootstrap, accessible, seo-friendly
 
@@ -17,7 +17,7 @@ This theme is built with Bootstrap 5 for professional layout and accessibility c
 */
 
 /* ============================================
-   GMCC DESIGN TOKENS - Premium System
+   DEMO DESIGN TOKENS - Premium System
    ============================================ */
 
 :root {
@@ -98,6 +98,20 @@ This theme is built with Bootstrap 5 for professional layout and accessibility c
 	margin: 0;
 	padding: 0;
 	box-sizing: border-box;
+	font-family: 'Barlow', sans-serif;
+}
+
+html {
+	font-size: 16px;
+	font-family: 'Barlow', sans-serif;
+}
+
+body {
+	font-family: 'Barlow', sans-serif;
+	font-weight: 400;
+	line-height: var(--lh-normal);
+	color: var(--color-dark);
+	background-color: var(--color-white);
 }
 
 html {
@@ -116,41 +130,53 @@ body {
 
 /* Typography - Hierarchy & Readability */
 h1, h2, h3, h4, h5, h6 {
-	font-weight: var(--fw-bold);
+	font-family: 'Barlow', sans-serif;
+	font-weight: 700;
 	line-height: var(--lh-heading);
 	margin-bottom: var(--space-l);
-	color: var(--color-dark);
+	color: var(--color-primary);
 	letter-spacing: -0.015em;
 }
 
 h1 { 
 	font-size: var(--fs-h1);
+	font-weight: 800;
 	letter-spacing: -0.02em;
 	margin-bottom: var(--space-xl);
+	color: var(--color-primary);
 }
 
 h2 { 
 	font-size: var(--fs-h2);
+	font-weight: 700;
 	margin-bottom: var(--space-xl);
+	color: var(--color-primary);
 }
 
 h3 { 
 	font-size: var(--fs-h3);
+	font-weight: 700;
 	margin-bottom: var(--space-l);
+	color: var(--color-primary);
 }
 
 h4 { 
 	font-size: var(--fs-h4);
+	font-weight: 600;
 	margin-bottom: var(--space-m);
+	color: var(--color-primary);
 }
 
 h5 { 
 	font-size: var(--fs-body-lg);
+	font-weight: 600;
 	margin-bottom: var(--space-m);
+	color: var(--color-primary);
 }
 
 h6 { 
 	font-size: var(--fs-body);
+	font-weight: 600;
 	margin-bottom: var(--space-m);
 	text-transform: uppercase;
 	letter-spacing: 0.5px;
@@ -160,7 +186,9 @@ h6 {
 p {
 	margin-bottom: var(--space-m);
 	color: var(--color-gray-700);
+	font-family: 'Barlow', sans-serif;
 	font-size: var(--fs-body);
+	font-weight: 400;
 	line-height: var(--lh-relaxed);
 }
 
@@ -169,16 +197,19 @@ p.lead {
 	color: var(--color-gray-500);
 	font-weight: 400;
 	margin-bottom: var(--space-xl);
+	font-family: 'Barlow', sans-serif;
 }
 
 strong, b {
-	font-weight: var(--fw-bold);
+	font-weight: 700;
 	color: var(--color-dark);
+	font-family: 'Barlow', sans-serif;
 }
 
 small {
 	font-size: var(--fs-small);
 	color: var(--color-gray-500);
+	font-family: 'Barlow', sans-serif;
 }
 
 a {

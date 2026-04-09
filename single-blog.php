@@ -4,7 +4,7 @@
  * 
  * Displays individual blog post with full content, sidebar, related posts
  * 
- * @package Georgia Muslim Chamber of Commerce
+ * @package DEMO_Theme
  */
 
 get_header(); ?>
@@ -40,13 +40,13 @@ get_header(); ?>
 		<!-- Breadcrumb -->
 		<div style="padding: var(--space-l) 0; background-color: var(--color-gray-100);">
 			<div class="blog-container">
-				<nav aria-label="<?php esc_attr_e( 'Breadcrumb', 'gmcc-theme' ); ?>" style="font-size: var(--fs-sm); color: var(--color-gray-700);">
+				<nav aria-label="<?php esc_attr_e( 'Breadcrumb', 'demo-theme' ); ?>" style="font-size: var(--fs-sm); color: var(--color-gray-700);">
 					<a href="<?php echo esc_url( home_url( '/' ) ); ?>" style="color: var(--color-primary); text-decoration: none;">
-						<?php _e( 'Home', 'gmcc-theme' ); ?>
+						<?php _e( 'Home', 'demo-theme' ); ?>
 					</a>
 					<span style="margin: 0 var(--space-s); color: var(--color-gray-500);">/</span>
 					<a href="<?php echo esc_url( get_post_type_archive_link( 'post' ) ); ?>" style="color: var(--color-primary); text-decoration: none;">
-						<?php _e( 'Blog', 'gmcc-theme' ); ?>
+						<?php _e( 'Blog', 'demo-theme' ); ?>
 					</a>
 					<span style="margin: 0 var(--space-s); color: var(--color-gray-500);">/</span>
 					<span style="color: var(--color-gray-700);">
@@ -126,7 +126,7 @@ get_header(); ?>
 							<!-- Share Buttons -->
 							<div style="margin-bottom: var(--space-2xl);">
 								<h4 style="font-size: var(--fs-sm); font-weight: var(--fw-bold); text-transform: uppercase; color: var(--color-gray-700); margin-bottom: var(--space-m);">
-									<?php _e( 'Share This Post', 'gmcc-theme' ); ?>
+									<?php _e( 'Share This Post', 'demo-theme' ); ?>
 								</h4>
 								<div style="display: flex; gap: var(--space-m);">
 									<?php
@@ -142,7 +142,7 @@ get_header(); ?>
 										style="display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; background-color: #1877F2; color: white; border-radius: var(--radius-base); text-decoration: none; transition: all var(--transition-base);"
 										onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='var(--shadow-md)';"
 										onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none';"
-										title="<?php esc_attr_e( 'Share on Facebook', 'gmcc-theme' ); ?>"
+										title="<?php esc_attr_e( 'Share on Facebook', 'demo-theme' ); ?>"
 									>
 										<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
 											<path d="M9 8H6v4h3v12h4v-12h3l1-4h-4V9c0-.6.6-1 1-1h2V4h-2c-3.3 0-6 2.7-6 6v2z"/>
@@ -157,7 +157,7 @@ get_header(); ?>
 										style="display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; background-color: #000000; color: white; border-radius: var(--radius-base); text-decoration: none; transition: all var(--transition-base);"
 										onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='var(--shadow-md)';"
 										onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none';"
-										title="<?php esc_attr_e( 'Share on Twitter', 'gmcc-theme' ); ?>"
+										title="<?php esc_attr_e( 'Share on Twitter', 'demo-theme' ); ?>"
 									>
 										<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
 											<path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2s9 5 20 5a9.5 9.5 0 00-9-5.5c4.75 2.25 10.5 0 13-4.5a13.38 13.38 0 01-1 4.5z"/>
@@ -172,7 +172,7 @@ get_header(); ?>
 										style="display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; background-color: #0A66C2; color: white; border-radius: var(--radius-base); text-decoration: none; transition: all var(--transition-base);"
 										onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='var(--shadow-md)';"
 										onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none';"
-										title="<?php esc_attr_e( 'Share on LinkedIn', 'gmcc-theme' ); ?>"
+										title="<?php esc_attr_e( 'Share on LinkedIn', 'demo-theme' ); ?>"
 									>
 										<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
 											<path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/>
@@ -186,7 +186,7 @@ get_header(); ?>
 										style="display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; background-color: var(--color-primary); color: white; border-radius: var(--radius-base); text-decoration: none; transition: all var(--transition-base);"
 										onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='var(--shadow-md)';"
 										onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none';"
-										title="<?php esc_attr_e( 'Share via Email', 'gmcc-theme' ); ?>"
+										title="<?php esc_attr_e( 'Share via Email', 'demo-theme' ); ?>"
 									>
 										<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
 											<rect x="2" y="4" width="20" height="16" rx="2"/>
@@ -205,10 +205,10 @@ get_header(); ?>
 											<?php echo esc_html( $author_name ); ?>
 										</h4>
 										<p style="margin: 0 0 var(--space-m) 0; font-size: var(--fs-sm); color: var(--color-gray-700);">
-											<?php echo wp_kses_post( get_the_author_meta( 'description' ) ?: __( 'Contributing author', 'gmcc-theme' ) ); ?>
+											<?php echo wp_kses_post( get_the_author_meta( 'description' ) ?: __( 'Contributing author', 'demo-theme' ) ); ?>
 										</p>
 										<a href="<?php echo esc_url( $author_url ); ?>" style="color: var(--color-primary); text-decoration: none; font-weight: var(--fw-semibold); font-size: var(--fs-sm);">
-											<?php _e( 'View All Posts', 'gmcc-theme' ); ?> →
+											<?php _e( 'View All Posts', 'demo-theme' ); ?> →
 										</a>
 									</div>
 								</div>
@@ -248,7 +248,7 @@ get_header(); ?>
 						?>
 							<div style="background-color: var(--color-gray-100); padding: var(--space-l); border-radius: var(--radius-lg); margin-bottom: var(--space-2xl);">
 								<h3 style="font-size: var(--fs-lg); font-weight: var(--fw-bold); color: var(--color-dark); margin: 0 0 var(--space-m) 0;">
-									<?php _e( 'Related Posts', 'gmcc-theme' ); ?>
+									<?php _e( 'Related Posts', 'demo-theme' ); ?>
 								</h3>
 								<ul style="list-style: none; padding: 0; margin: 0;">
 									<?php while ( $related_query->have_posts() ) : $related_query->the_post(); ?>
@@ -263,7 +263,7 @@ get_header(); ?>
 									<?php endwhile; ?>
 								</ul>
 								<a href="<?php echo esc_url( get_post_type_archive_link( 'post' ) ); ?>" style="display: inline-block; margin-top: var(--space-m); color: var(--color-primary); text-decoration: none; font-weight: var(--fw-semibold); font-size: var(--fs-sm);">
-									<?php _e( 'View All Posts', 'gmcc-theme' ); ?> →
+									<?php _e( 'View All Posts', 'demo-theme' ); ?> →
 								</a>
 							</div>
 						<?php
@@ -278,7 +278,7 @@ get_header(); ?>
 						?>
 							<div style="background-color: var(--color-gray-100); padding: var(--space-l); border-radius: var(--radius-lg);">
 								<h3 style="font-size: var(--fs-lg); font-weight: var(--fw-bold); color: var(--color-dark); margin: 0 0 var(--space-m) 0;">
-									<?php _e( 'Categories', 'gmcc-theme' ); ?>
+									<?php _e( 'Categories', 'demo-theme' ); ?>
 								</h3>
 								<ul style="list-style: none; padding: 0; margin: 0;">
 									<?php foreach ( $all_categories as $cat ) : ?>
@@ -311,7 +311,7 @@ get_header(); ?>
 					if ( $prev_post ) :
 					?>
 						<a href="<?php echo esc_url( get_permalink( $prev_post->ID ) ); ?>" style="flex: 1; padding: var(--space-l); background-color: white; border: 1px solid var(--color-gray-200); border-radius: var(--radius-lg); text-decoration: none; transition: all var(--transition-base);" onmouseover="this.style.boxShadow='var(--shadow-md)'; this.style.borderColor='var(--color-primary)';" onmouseout="this.style.boxShadow='none'; this.style.borderColor='var(--color-gray-200)';">
-							<small style="color: var(--color-gray-600); font-size: var(--fs-sm);">← <?php _e( 'Previous Post', 'gmcc-theme' ); ?></small>
+							<small style="color: var(--color-gray-600); font-size: var(--fs-sm);">← <?php _e( 'Previous Post', 'demo-theme' ); ?></small>
 							<div style="color: var(--color-primary); font-weight: var(--fw-semibold); margin-top: var(--space-s);">
 								<?php echo esc_html( $prev_post->post_title ); ?>
 							</div>
@@ -322,7 +322,7 @@ get_header(); ?>
 					if ( $next_post ) :
 					?>
 						<a href="<?php echo esc_url( get_permalink( $next_post->ID ) ); ?>" style="flex: 1; padding: var(--space-l); background-color: white; border: 1px solid var(--color-gray-200); border-radius: var(--radius-lg); text-decoration: none; text-align: right; transition: all var(--transition-base);" onmouseover="this.style.boxShadow='var(--shadow-md)'; this.style.borderColor='var(--color-primary)';" onmouseout="this.style.boxShadow='none'; this.style.borderColor='var(--color-gray-200)';">
-							<small style="color: var(--color-gray-600); font-size: var(--fs-sm);"><?php _e( 'Next Post', 'gmcc-theme' ); ?> →</small>
+							<small style="color: var(--color-gray-600); font-size: var(--fs-sm);"><?php _e( 'Next Post', 'demo-theme' ); ?> →</small>
 							<div style="color: var(--color-primary); font-weight: var(--fw-semibold); margin-top: var(--space-s);">
 								<?php echo esc_html( $next_post->post_title ); ?>
 							</div>
